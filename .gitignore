@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Streamlit runtime/local state
+.streamlit/secrets.toml
+
+# Local SOC data and exports
+soc_incidents.db
+soc_incidents.db-*
+exports/*
+!exports/.gitkeep
+*.xlsx
+*.xls
+*.csv
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
